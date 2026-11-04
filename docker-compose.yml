@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: superklok/superklokpointca:1.11.22
+    image: superklok/superklokpointca:1.11.23
     build: 
       context: .
       target: prod
